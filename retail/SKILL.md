@@ -1,15 +1,16 @@
 ---
 name: retail
-description: "Heartland Retail monolith knowledge base, organized by topic under references/. Use for Heartland Retail engineering work: coffee migration, CoffeeScript to JS/TS, 零售单体、coffee 迁移."
+description: "Heartland Retail (springboard-retail) engineering workflows. Use to plan or adjust CoffeeScript migrations, draft Jira tickets from the plan, or migrate and review code from a Jira ticket."
 ---
 
 # Retail
 
-Topic-indexed reference for the Heartland Retail monolith. Read only the topic file
-that matches the request.
+`springboard-retail` is the product repository. Its monolith frontend lives in `apps/monolith`; legacy Sagamore/Backbone code and React components coexist. Confirm the target checkout and follow its `AGENTS.md` before changing code.
+
+Development runs in Docker Compose. Use the repository's `misc/dev-tools/bin/sr-dev` for product commands (`sr-dev test apps` for frontend Jest); the frontend service is `sr_web`. Do not run Yarn or Bundler on the host. A topic that mounts external tools specifies its own container wrapper.
+
+Jira project: `HRTL`. Issue URLs use `https://genius.atlassian.net/browse/HRTL-XXXXX`, where `XXXXX` is the numeric issue number. Use this site for bare `HRTL-` keys.
 
 ## Topics
 
-| Topic            | Reference                                                    | Use for                                       |
-| ---------------- | ------------------------------------------------------------ | --------------------------------------------- |
-| coffee-migration | [references/coffee-migration.md](references/coffee-migration.md) | CoffeeScript → JS/TS migration in the monolith |
+- [CoffeeScript migration](references/coffee-migration.md) — plan remaining work, issue a ticket, or execute/review one.
