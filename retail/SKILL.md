@@ -1,6 +1,6 @@
 ---
 name: retail
-description: "Heartland Retail (springboard-retail) engineering workflows. Use to plan or adjust CoffeeScript migrations, draft Jira tickets from the plan, or migrate and review code from a Jira ticket."
+description: "Heartland Retail (springboard-retail) engineering workflows. Use to plan or adjust CoffeeScript migrations, draft Jira tickets from the plan, migrate and review code from a Jira ticket, or audit Snyk-listed GitHub branches and clean up confirmed selections."
 ---
 
 # Retail
@@ -14,3 +14,4 @@ Jira project: `HRTL`. Issue URLs use `https://genius.atlassian.net/browse/HRTL-X
 ## Topics
 
 - [CoffeeScript migration](references/coffee-migration.md) — plan remaining work, issue a ticket, or execute/review one.
+- [Snyk](references/snyk.md) — audit GitHub branches listed in Snyk and delete only confirmed selections.
